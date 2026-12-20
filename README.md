@@ -10,25 +10,18 @@
 - **智能应用识别** - 自动识别 Electron 应用（如 Trae）及其 Helper 进程
 - **开机自启动** - 支持设置开机自动启动
 
-## 系统要求
+## 下载与安装
 
-- macOS 10.13 或更高版本
+在 [v1.0.1 发布页](https://github.com/Funning0423/Nspm26/releases/tag/v1.0.1) 下载 `Nspm26-v1.0.1.dmg`。打开磁盘映像，把 Nspm26 拖到「应用程序」后启动。此版本修复了切换 VPN 时总网速统计偏低或突变的问题。
 
-## 构建
+## 从源码运行
 
-```bash
-cd NetSpeedMonitor
-swift build -c release
-```
-
-## 打包
+[Swift Package](NetSpeedMonitor/Package.swift) 声明的最低系统版本为 macOS 10.13，构建需要 Swift 5.5 或更高版本的工具链。
 
 ```bash
-# 创建 app 包
-mkdir -p dist/Nspm26.app/Contents/MacOS
-mkdir -p dist/Nspm26.app/Contents/Resources
-cp .build/release/NetSpeedMonitor dist/Nspm26.app/Contents/MacOS/
-chmod +x dist/Nspm26.app/Contents/MacOS/NetSpeedMonitor
+git clone https://github.com/Funning0423/Nspm26.git
+cd Nspm26/NetSpeedMonitor
+swift run -c release NetSpeedMonitor
 ```
 
 ## 使用
@@ -38,13 +31,9 @@ chmod +x dist/Nspm26.app/Contents/MacOS/NetSpeedMonitor
 - 应用下载速度排行
 - 流量使用排行
 
-## 许可证
+[观看演示](https://funnyai.ggff.net/#net) · 如果它帮你找到了占用带宽的应用，欢迎给这个仓库点 Star。
 
-MIT License
-
----
-
-> **项目演进说明 / Evolution Notice**：本项目的核心 macOS 菜单栏实时网速监控能力现已重构并原生融合至新项目 [**MemoryGuard**](https://github.com/Funning0423/MemoryGuard) 中，推荐前往体验最新版本。
+[MemoryGuard](https://github.com/Funning0423/MemoryGuard) 也集成了 Nspm26 的网速监控功能，可以同时查看内存压力和网络流量。
 
 ## ⚖️ 许可、不可商用与免责声明 · License, Non-Commercial Use & Disclaimer
 
