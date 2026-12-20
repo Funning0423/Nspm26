@@ -13,36 +13,22 @@
 - ✅ 重置流量统计
 - ✅ macOS 风格应用图标
 
-## 截图
+## 本仓库中的版本
 
-![Screenshot](screenshot.png)
+这个目录保留了 NetSpeedMonitor 的 Swift 包名。当前仓库以 Nspm26 发布应用。[观看演示](https://funnyai.ggff.net/#net) · [查看项目说明](../README.md)
 
-## 系统要求
-
-- macOS 10.13 或更高版本
-- Apple Silicon 或 Intel 处理器
+[Package.swift](Package.swift) 声明的最低系统版本为 macOS 10.13，构建工具为 Swift 5.5 或更高版本。
 
 ## 安装
 
-### 方式一：下载发布版本
+在 [v1.0.1 发布页](https://github.com/Funning0423/Nspm26/releases/tag/v1.0.1) 下载 `Nspm26-v1.0.1.dmg`，打开磁盘映像，将 Nspm26 拖到「应用程序」。
 
-1. 前往 [Releases](../../releases) 页面
-2. 下载最新版本的 `NetSpeedMonitor.dmg`
-3. 打开 DMG 文件，将应用拖入 Applications 文件夹
-4. 首次运行可能需要右键点击 → 打开
-
-### 方式二：从源码构建
+也可以从源码运行。
 
 ```bash
-# 克隆仓库
-git clone https://github.com/yourusername/NetSpeedMonitor.git
-cd NetSpeedMonitor
-
-# 构建
-swift build -c release
-
-# 运行
-.build/release/NetSpeedMonitor
+git clone https://github.com/Funning0423/Nspm26.git
+cd Nspm26/NetSpeedMonitor
+swift run -c release NetSpeedMonitor
 ```
 
 ## 使用方法
@@ -59,11 +45,11 @@ swift build -c release
 
 - Swift 5.5
 - AppKit
-- Network Framework
+- SystemConfiguration 和 CoreWLAN
 
 ## 许可证
 
-MIT License
+上游 NetSpeedMonitor 的代码保留 [MIT License](LICENSE)。本仓库作者的新增部分遵循[根目录的非商用许可](../LICENSE)。
 
 ## 贡献
 

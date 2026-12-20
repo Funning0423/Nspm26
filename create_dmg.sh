@@ -1,4 +1,10 @@
 #!/bin/bash
+set -e
+cd "$(dirname "$0")"
+if ! command -v create-dmg >/dev/null 2>&1; then
+    echo "Error: create-dmg is required." >&2
+    exit 1
+fi
 
 # 设置变量
 APP_NAME="Nspm26"
@@ -10,7 +16,7 @@ ICON_PATH="DMGIcon.icns"
 # 检查应用是否存在
 if [ ! -d "$APP_PATH" ]; then
     echo "Error: Application not found at $APP_PATH"
-    echo "Please build the application first"
+    echo "This packaging script requires a prepared release/Nspm26.app bundle. swift build creates only an executable."
     exit 1
 fi
 
